@@ -1,0 +1,8 @@
+{
+  "name": "Blog Catatan Guru IPS",
+  "description": "Perbaikan dan menuju lebih baik seterusnya",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
